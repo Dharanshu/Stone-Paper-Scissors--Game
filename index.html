@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rock-Paper-Scissors</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" href="./images/icon.png" type="image/x-icon">
+</head>
+
+<body>
+    <main>
+        <nav>
+            <a href="./index.html">
+                <h1>Rock-Paper-Scissors</h1>
+            </a>
+            <a href="./index.html"><button class="reset-btn">Reset Game</button></a>
+
+
+        </nav>
+        <p class="msg">Pick Your Move</p>
+
+        <div class="container">
+            <div class="user">
+                <p class="h1">Your move is :</p>
+                <p id="user-move"></p>
+            </div>
+            <div class="choices">
+                <div>
+                    <div class="choice" id="Rock">
+                        <img src="./images/rock.png" alt="">
+                    </div>
+                    <h3>Rock</h3>
+                </div>
+
+                <div>
+                    <div class="choice" id="Paper">
+                        <img src="./images/paper.png" alt="">
+                    </div>
+                    <h3>Paper</h3>
+                </div>
+
+                <div>
+                    <div class="choice" id="Scissors">
+                        <img src="./images/scissors.png" alt="">
+                    </div>
+                    <h3>Scissors</h3>
+                </div>
+            </div>
+            <div class="comp">
+                <p class="h1">Computer move is :</p>
+                <p id="comp-move"></p>
+            </div>
+        </div>
+        <div>
+            <h2 class="headScore">SCORE BOARD</h2>
+            <div class="score-board">
+                <div class="score">
+                    <p id="user-score">0</p>
+                    <p>You</p>
+                </div>
+                <h2>v/s</h2>
+                <div class="score">
+                    <p id="comp-score">0</p>
+                    <p>Comp</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="msg-container">
+            <p id="whoWin" class="hide">who win</p>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
